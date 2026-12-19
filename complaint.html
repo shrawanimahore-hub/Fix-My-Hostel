@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register Complaint | Fix My Hostel</title>
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/forms.css">
+
+    <script src="js/complaint.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">Fix My Hostel</div>
+    <nav>
+        <a href="student_dashboard.html">Dashboard</a>
+        <a href="complaint.html">Register Complaint</a>
+        <a href="status.html">My Complaints</a>
+        <a href="index.html">Logout</a>
+    </nav>
+</header>
+
+<section class="page-container">
+    <div class="form-box">
+
+        <h2>Register a Complaint</h2>
+
+        <input type="text" id="roomNo" placeholder="Room Number">
+
+        <input type="text" id="department" placeholder="Department">
+
+        <!-- COMPLAINT TITLE (TEXT INPUT – ORIGINAL WORKING VERSION) -->
+        <input type="text" id="title" placeholder="Complaint Title">
+
+        <textarea id="description" rows="5"
+                  placeholder="Describe your complaint"></textarea>
+
+        <button type="button" onclick="submitComplaint()">
+            Submit Complaint
+        </button>
+
+        <p id="successMsg" style="color: green; text-align: center;"></p>
+
+    </div>
+</section>
+
+</body>
+</html>

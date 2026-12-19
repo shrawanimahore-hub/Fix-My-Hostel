@@ -1,0 +1,42 @@
+<!-- //student_login -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Login | Fix My Hostel</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <script src="js/auth.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT IMAGE -->
+    <div class="image-section">
+        <img src="images/hostel3.jpg" alt="Hostel">
+    </div>
+
+    <!-- RIGHT LOGIN -->
+    <div class="login-section">
+        <div class="login-box">
+            <h1>Student Login</h1>
+            <p>Enter your details to continue</p>
+
+            <input type="text" id="studentId" placeholder="Student Name" required>
+            <input type="text" id="roomNo" placeholder="Room Number" required>
+
+            <button class="btn student-btn" onclick="studentLogin()">
+                Login
+            </button>
+
+            <div class="back-link">
+                <a href="index.html">← Back to Home</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

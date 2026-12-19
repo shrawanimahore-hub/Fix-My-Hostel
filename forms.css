@@ -1,0 +1,124 @@
+/* FORM.css PAGE WRAPPER */
+
+.navbar {
+    background: #1b3a2a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar nav a:hover {
+    text-decoration: underline;
+}
+.form-wrapper {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f2f7f3;
+}
+
+
+.form-box {
+    background: #ffffff;
+    padding: 30px 35px;
+    width: 100%;
+    max-width: 480px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+    /* 🔴 THIS IS THE KEY FIX */
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================= FORM TITLE ================= */
+
+.form-box h2 {
+    margin-bottom: 20px;
+    color: #1b3a2a;
+    text-align: center;
+}
+
+/* ================= INPUTS & TEXTAREA ================= */
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.form-box input:focus,
+.form-box textarea:focus {
+    outline: none;
+    border-color: #1b3a2a;
+}
+
+/* ================= TEXTAREA ================= */
+
+.form-box textarea {
+    resize: none;
+}
+
+/* ================= BUTTON ================= */
+
+.form-box button {
+    margin-top: 10px;
+    padding: 12px;
+    background: #1b3a2a;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.form-box button:hover {
+    background: #12261b;
+}
+
+/* ================= SUCCESS MESSAGE ================= */
+
+#successMsg {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 14px;
+    color: green;
+    font-weight: 600;
+}
+/* CENTER FORM IN PAGE-CONTAINER (ONLY THIS FIX) */
+.page-container {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* SUCCESS MESSAGE */
+.success {
+    margin-top: 15px;
+    color: green;
+    font-weight: 600;
+    text-align: center;
+}

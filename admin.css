@@ -1,0 +1,76 @@
+/* ADMIN.css LOGIN PAGE */
+
+body {
+    background: #2f5d3a;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* LOGIN BOX */
+.login-box {
+    background: #ffffff;
+    padding: 45px 40px;
+    width: 100%;
+    max-width: 360px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* HEADING */
+.login-box h2 {
+    margin-bottom: 20px;
+    color: #2f5d3a;
+    font-size: 26px;
+}
+
+/* INPUT */
+.login-box input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.login-box input:focus {
+    outline: none;
+    border-color: #1b3a2a;
+}
+
+/* BUTTON */
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: #1b3a2a;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.login-box button:hover {
+    background: #12261b;
+}
+
+/* BACK LINK */
+.back-link {
+    margin-top: 18px;
+    display: block;
+    font-size: 14px;
+}
+
+.back-link a {
+    text-decoration: none;
+    color: #2f5d3a;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}

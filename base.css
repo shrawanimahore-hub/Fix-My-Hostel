@@ -1,0 +1,104 @@
+/* base.css RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* IMAGE SECTION */
+.image-section {
+    flex: 1;
+    overflow: hidden;
+}
+
+.image-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* LOGIN SECTION */
+.login-section {
+    flex: 1;
+    background: #2f5d3a;   /* deep green shade */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* LOGIN BOX */
+.login-box {
+    background: #ffffff;
+    padding: 50px 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.login-box h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #2f5d3a;
+}
+
+.login-box p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 35px;
+}
+
+/* BUTTONS */
+.role-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+/* STUDENT BUTTON */
+.student-btn {
+    background: #4caf50;   /* green */
+    color: #ffffff;
+}
+
+.student-btn:hover {
+    background: #3e8e41;
+}
+
+/* ADMIN BUTTON */
+.admin-btn {
+    background: #1b3a2a;   /* darker green */
+    color: #ffffff;
+}
+
+.admin-btn:hover {
+    background: #12261b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .image-section {
+        height: 40vh;
+    }
+}

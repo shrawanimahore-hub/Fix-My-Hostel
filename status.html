@@ -1,0 +1,47 @@
+<!-- //status -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Complaints | Fix My Hostel</title>
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/table.css">
+
+    <script src="js/status.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">Fix My Hostel</div>
+    <nav>
+        <a href="student_dashboard.html">Dashboard</a>
+        <a href="complaint.html">Register Complaint</a>
+        <a href="status.html">My Complaints</a>
+        <a href="index.html">Logout</a>
+    </nav>
+</header>
+
+<!-- PAGE CONTENT -->
+<section class="page-container">
+    <h2>My Complaints</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Complaint Type</th>
+                <th>Department</th>
+                <th>Date</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="complaintTable">
+            <!-- rows added by JS -->
+        </tbody>
+    </table>
+</section>
+
+</body>
+</html>

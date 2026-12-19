@@ -1,0 +1,116 @@
+
+/* ===============================
+   ADMIN DASHBOARD ONLY
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(to right, #232526, #414345);
+    color: #fff;
+}
+
+/* ===== HEADER ===== */
+.admin-header {
+    background: rgba(0,0,0,0.75);
+    padding: 16px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-header h2 {
+    font-size: 22px;
+}
+
+.admin-header a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.admin-header a:hover {
+    text-decoration: underline;
+}
+
+/* ===== DASHBOARD CARDS ===== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 35px;
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    padding: 28px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* ===== TABLE (IF USED IN DASHBOARD) ===== */
+table {
+    width: 95%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: rgba(0,0,0,0.65);
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+th {
+    background: rgba(0,0,0,0.85);
+}
+
+tr:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+/* ===== STATUS COLORS ===== */
+.status.pending {
+    color: #f1c40f;
+    font-weight: bold;
+}
+
+.status.approved {
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+.status.rejected {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .cards {
+        padding: 20px;
+    }
+
+    .admin-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
